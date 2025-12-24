@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Bangalore to Yercaud | NYE Expedition</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Markdown Parser for AI responses -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+            -webkit-tap-highlight-color: transparent;
+            color: #334155;
+        }
+        
+        h1, h2, h3, .serif {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+        .tab-content {
+            display: none;
+            animation: fadeIn 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        
+        .tab-content.active { display: block; }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .timeline-line::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 20px;
+            width: 2px;
+            background: #e2e8f0;
+            z-index: 0;
+        }
+
+        .map-btn {
+            background-color: #eff6ff;
+            color: #2563eb;
+            font-weight: 600;
+            padding: 8px 12px;
+            border-radius: 8px;
+            font-size: 0.75rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: all 0.2s;
+            border: 1px solid #dbeafe;
+        }
+        .map-btn:active { transform: scale(0.96); }
+
+        .wiki-btn {
+            background-color: #f8fafc;
+            color: #475569;
+            font-weight: 600;
+            padding: 8px 12px;
+            border-radius: 8px;
+            font-size: 0.75rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: all 0.2s;
+            border: 1px solid #e2e8f0;
+        }
+
+        .washroom-badge {
+            background-color: #f0fdf4;
+            color: #166534;
+            border: 1px solid #bbf7d0;
+            font-size: 0.65rem;
+            padding: 2px 6px;
+            border-radius: 99px;
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+        }
+        
+        .stat-card {
+            background: white;
+            padding: 1rem;
+            border-radius: 1rem;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+            border: 1px solid #f1f5f9;
+            text-align: center;
+        }
+
+        /* AI Chat Styles */
+        .chat-message {
+            max-width: 85%;
+            margin-bottom: 12px;
+            padding: 12px 16px;
+            border-radius: 16px;
+            font-size: 0.9rem;
+            line-height: 1.5;
+            position: relative;
+            animation: fadeIn 0.3s ease;
+        }
+        .chat-user {
+            background: #ecfdf5;
+            color: #065f46;
+            margin-left: auto;
+            border-bottom-right-radius: 4px;
+        }
+        .chat-ai {
+            background: white;
+            color: #334155;
+            margin-right: auto;
+            border-bottom-left-radius: 4px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            border: 1px solid #f1f5f9;
+        }
+        .typing-dot {
+            display: inline-block;
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background-color: #cbd5e1;
+            animation: typing 1.4s infinite ease-in-out both;
+            margin: 0 2px;
+        }
+        .typing-dot:nth-child(1) { animation-delay: -0.32s; }
+        .typing-dot:nth-child(2) { animation-delay: -0.16s; }
+        @keyframes typing {
+            0%, 80%, 100% { transform: scale(0); }
+            40% { transform: scale(1); }
+        }
+        .fab-ai {
+            position: fixed;
+            bottom: 80px;
+            right: 20px;
+            z-index: 40;
+            box-shadow: 0 4px 15px rgba(16, 185, 129, 0.4);
+            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .fab-ai:active { transform: scale(0.9); }
+
+        /* Markdown Styles inside chat */
+        .chat-ai strong { font-weight: 600; color: #0f172a; }
+        .chat-ai ul { list-style-type: disc; margin-left: 20px; margin-top: 5px; margin-bottom: 5px; }
+        .chat-ai p { margin-bottom: 8px; }
+        .chat-ai p:last-child { margin-bottom: 0; }
+        
+        .img-overlay-gradient {
+            background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.3) 50%, rgba(0,0,0,0) 100%);
+        }
+    </style>
+</head>
+<body class="pb-24 bg-slate-50">
+
+    <!-- Header -->
+    <header class="fixed top-0 w-full bg-white/95 backdrop-blur-md z-50 border-b border-slate-200 px-4 py-3 flex justify-between items-center transition-all duration-300">
+        <div>
+            <h1 class="text-xl font-bold text-slate-800 tracking-tight">Shevaroy<span class="text-emerald-600">Escape</span></h1>
+            <p class="text-[10px] text-slate-500 font-medium uppercase tracking-wider">Convoy: XUV & Deepam Cab</p>
+        </div>
+        <button onclick="showTrafficAlert()" class="bg-red-50 text-red-600 text-xs font-bold px-3 py-1.5 rounded-full border border-red-100 flex items-center animate-pulse">
+            <i class="fas fa-bell mr-1.5"></i> Alert
+        </button>
+    </header>
+
+    <main class="mt-20 container mx-auto max-w-md md:max-w-2xl px-3">
+
+        <!-- HOME TAB -->
+        <div id="tab-home" class="tab-content active">
+            <!-- New Hero Section -->
+            <div class="mb-6 relative">
+                <div class="absolute -top-4 -left-4 w-24 h-24 bg-emerald-100 rounded-full blur-3xl opacity-50"></div>
+                <h2 class="text-3xl font-bold serif mb-1 text-slate-900 leading-tight">Ascend to the <br>Shevaroys.</h2>
+                <p class="text-slate-500 text-sm">Dec 31st Expedition • 20 Hairpin Bends</p>
+            </div>
+
+            <!-- Featured Destination Card -->
+            <div class="relative h-56 rounded-2xl overflow-hidden shadow-lg mb-6 group">
+                <!-- Hairpin Bend / Mountain Road Image -->
+                <img src="https://images.unsplash.com/photo-1605218427306-633ba27c9e08?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" alt="Yercaud Ghat Road">
+                <div class="absolute inset-0 img-overlay-gradient flex flex-col justify-end p-5">
+                    <span class="bg-emerald-500/90 backdrop-blur-md text-white text-[10px] font-bold px-2 py-1 rounded w-fit mb-2">Base Camp</span>
+                    <h3 class="text-2xl font-bold text-white mb-0.5">Mudberys Eco Stay</h3>
+                    <p class="text-slate-300 text-xs flex items-center"><i class="fas fa-map-marker-alt mr-1"></i> Berry Garden, Pagoda Point Rd</p>
+                </div>
+            </div>
+
+            <!-- Trip Stats Grid -->
+            <div class="grid grid-cols-2 gap-3 mb-6">
+                <div class="stat-card">
+                    <div class="text-emerald-600 mb-1"><i class="fas fa-road text-xl"></i></div>
+                    <div class="text-2xl font-bold text-slate-800">230</div>
+                    <div class="text-[10px] text-slate-400 uppercase font-semibold">Kilometers</div>
+                </div>
+                <div class="stat-card">
+                    <div class="text-blue-600 mb-1"><i class="fas fa-mountain text-xl"></i></div>
+                    <div class="text-2xl font-bold text-slate-800">1515m</div>
+                    <div class="text-[10px] text-slate-400 uppercase font-semibold">Altitude</div>
+                </div>
+                <div class="stat-card">
+                    <div class="text-orange-500 mb-1"><i class="fas fa-temperature-low text-xl"></i></div>
+                    <div class="text-2xl font-bold text-slate-800">14°C</div>
+                    <div class="text-[10px] text-slate-400 uppercase font-semibold">Night Temp</div>
+                </div>
+                <div class="stat-card">
+                    <div class="text-purple-500 mb-1"><i class="fas fa-car-side text-xl"></i></div>
+                    <div class="text-2xl font-bold text-slate-800">1+1</div>
+                    <div class="text-[10px] text-slate-400 uppercase font-semibold">XUV + Cab</div>
+                </div>
+            </div>
+
+            <!-- Action Menu -->
+            <h3 class="font-bold text-slate-800 mb-3 px-1 text-sm uppercase tracking-wider">Navigate</h3>
+            <div class="space-y-3">
+                <button onclick="switchTab('tab-route')" class="w-full bg-white p-4 rounded-xl shadow-sm border border-slate-100 flex items-center justify-between active:bg-slate-50 transition-colors">
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 rounded-full bg-blue-50 flex items-center justify-center text-blue-600"><i class="fas fa-route"></i></div>
+                        <div class="text-left">
+                            <div class="font-bold text-slate-800 text-sm">Convoy Route</div>
+                            <div class="text-xs text-slate-500">Pickups • Cab Info • Route</div>
+                        </div>
+                    </div>
+                    <i class="fas fa-chevron-right text-slate-300"></i>
+                </button>
+                
+                <button onclick="switchTab('tab-itinerary')" class="w-full bg-white p-4 rounded-xl shadow-sm border border-slate-100 flex items-center justify-between active:bg-slate-50 transition-colors">
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 rounded-full bg-purple-50 flex items-center justify-center text-purple-600"><i class="fas fa-calendar-alt"></i></div>
+                        <div class="text-left">
+                            <div class="font-bold text-slate-800 text-sm">Detailed Itinerary</div>
+                            <div class="text-xs text-slate-500">Dec 31 & Jan 1 Plan</div>
+                        </div>
+                    </div>
+                    <i class="fas fa-chevron-right text-slate-300"></i>
+                </button>
+
+                <button onclick="switchTab('tab-stay')" class="w-full bg-white p-4 rounded-xl shadow-sm border border-slate-100 flex items-center justify-between active:bg-slate-50 transition-colors">
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 rounded-full bg-green-50 flex items-center justify-center text-green-600"><i class="fas fa-home"></i></div>
+                        <div class="text-left">
+                            <div class="font-bold text-slate-800 text-sm">Mudberys Guide</div>
+                            <div class="text-xs text-slate-500">Host Vignesh • Food Menu</div>
+                        </div>
+                    </div>
+                    <i class="fas fa-chevron-right text-slate-300"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- ROUTE TAB -->
+        <div id="tab-route" class="tab-content">
+            <h2 class="text-2xl font-bold mb-4 serif text-slate-800">Route Logistics</h2>
+            
+            <!-- Convoy Card -->
+            <div class="bg-slate-800 text-white p-5 rounded-2xl mb-8 shadow-xl relative overflow-hidden">
+                <div class="absolute top-0 right-0 p-4 opacity-10"><i class="fas fa-map-marked-alt text-6xl"></i></div>
+                <h3 class="font-bold text-emerald-400 mb-4 text-xs uppercase tracking-widest border-b border-slate-700 pb-2">Convoy Formation</h3>
+                <div class="space-y-4 text-sm relative z-10">
+                    <div class="flex items-center gap-3">
+                        <div class="bg-slate-700 p-2 rounded text-emerald-400"><i class="fas fa-car-side"></i></div>
+                        <div>
+                            <span class="font-bold block">XUV (Lead Car)</span>
+                            <span class="text-slate-400 text-xs">Navigation & Hazard Spotting</span>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div class="bg-slate-700 p-2 rounded text-blue-400"><i class="fas fa-taxi"></i></div>
+                        <div>
+                            <span class="font-bold block">Deepam Taxi (Sedan AC)</span>
+                            <span class="text-slate-400 text-xs">ID: 598487 • Start: KPN Fresh Bellandur</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cab Booking Details -->
+            <div class="bg-indigo-50 rounded-xl p-5 mb-8 border border-indigo-100 relative">
+                <div class="absolute -top-3 right-4 bg-indigo-600 text-white text-[10px] font-bold px-2 py-1 rounded uppercase tracking-wider">Cab Confirmed</div>
+                <h3 class="font-bold text-indigo-900 mb-3 text-sm flex items-center"><i class="fas fa-file-invoice mr-2"></i>Deepam Taxi Details</h3>
+                <div class="space-y-2 text-xs text-indigo-800">
+                    <div class="flex justify-between border-b border-indigo-200 pb-1"><span>Booking ID:</span> <strong>598487</strong></div>
+                    <div class="flex justify-between border-b border-indigo-200 pb-1"><span>Base Price:</span> <strong>₹6100 (500km)</strong></div>
+                    <div class="flex justify-between border-b border-indigo-200 pb-1"><span>Driver Bata:</span> <strong>₹600</strong></div>
+                    <div class="flex justify-between border-b border-indigo-200 pb-1"><span>Extra Km:</span> <strong>₹11/km</strong></div>
+                    <div class="flex justify-between"><span>Night Bata:</span> <strong>₹300 (10pm-6am)</strong></div>
+                    <p class="text-[10px] text-indigo-600 mt-2 italic">*Tolls (Roundtrip), Parking & Permit extra.</p>
+                </div>
+            </div>
+
+            <!-- Toll Info Badge -->
+            <div class="flex items-center justify-between bg-yellow-50 p-3 rounded-xl border border-yellow-200 mb-6">
+                <div class="flex items-center gap-2">
+                    <div class="w-8 h-8 rounded-full bg-yellow-100 flex items-center justify-center text-yellow-600"><i class="fas fa-ticket-alt"></i></div>
+                    <div>
+                        <div class="text-xs font-bold text-yellow-900">Est. Tolls (One Way)</div>
+                        <div class="text-[10px] text-yellow-700">Attibele, Krishnagiri, Thoppur...</div>
+                    </div>
+                </div>
+                <div class="text-sm font-bold text-yellow-800">~₹430</div>
+            </div>
+
+            <!-- OUTBOUND Timeline -->
+            <div class="mb-8">
+                <h3 class="text-xs font-bold text-emerald-700 uppercase tracking-wider mb-5 pl-2 border-l-4 border-emerald-500">Outbound: Dec 31</h3>
+                <div class="relative timeline-line pl-2 space-y-8">
+                    
+                    <!-- Start -->
+                    <div class="relative pl-10">
+                        <div class="absolute left-0 top-1 w-10 h-10 bg-white border-[3px] border-slate-700 rounded-full flex items-center justify-center z-10 font-bold text-[10px] text-slate-700 shadow-sm">06:00</div>
+                        <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-100">
+                            <h4 class="font-bold text-slate-800">Pruksa Silvana (Start)</h4>
+                            <p class="text-xs text-slate-500 mb-2"><strong>XUV Start.</strong> Route via Budigere Cross.</p>
+                            <a href="https://www.google.com/maps/dir/?api=1&origin=Pruksa+Silvana+Bengaluru&destination=Brigade+Parkside+East+Bengaluru" target="_blank" class="map-btn">
+                                <i class="fas fa-location-arrow"></i> Nav to Brigade Parkside
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Pickup 1 -->
+                    <div class="relative pl-10">
+                        <div class="absolute left-0 top-1 w-10 h-10 bg-white border-[3px] border-emerald-500 rounded-full flex items-center justify-center z-10 font-bold text-[10px] text-emerald-700 shadow-sm">06:30</div>
+                        <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-100">
+                            <h4 class="font-bold text-slate-800">Pickup: Brigade Parkside East</h4>
+                            <p class="text-xs text-slate-500 mb-2">Sarjapur Road. Quick pickup.</p>
+                            <a href="https://www.google.com/maps/dir/?api=1&origin=Brigade+Parkside+East+Bengaluru&destination=KPN+Fresh+Bellandur" target="_blank" class="map-btn">
+                                <i class="fas fa-location-arrow"></i> Nav to KPN Fresh
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Pickup 2 (Cab Start) -->
+                    <div class="relative pl-10">
+                        <div class="absolute left-0 top-1 w-10 h-10 bg-white border-[3px] border-blue-600 rounded-full flex items-center justify-center z-10 font-bold text-[10px] text-blue-700 shadow-sm">07:00</div>
+                        <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-100">
+                            <div class="flex justify-between items-start">
+                                <h4 class="font-bold text-slate-800">KPN Fresh - Bellandur</h4>
+                                <span class="bg-blue-100 text-blue-800 text-[9px] font-bold px-1.5 py-0.5 rounded">CAB START</span>
+                            </div>
+                            <p class="text-xs text-slate-500 mb-2">Deepam Taxi Report Time. Cherry Lane, Green Glen Layout.</p>
+                            <a href="https://www.google.com/maps/dir/?api=1&origin=KPN+Fresh+Bellandur&destination=Sri+Sampoorna+Bhavan+Hosur" target="_blank" class="map-btn">
+                                <i class="fas fa-location-arrow"></i> Nav to Breakfast
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Breakfast -->
+                    <div class="relative pl-10">
+                        <div class="absolute left-0 top-1 w-10 h-10 bg-white border-[3px] border-orange-400 rounded-full flex items-center justify-center z-10 font-bold text-[10px] text-orange-600 shadow-sm">08:30</div>
+                        <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-100">
+                            <div class="flex justify-between items-start mb-1">
+                                <h4 class="font-bold text-slate-800">Breakfast: A2B / Sri Sampoorna</h4>
+                                <span class="washroom-badge"><i class="fas fa-restroom"></i> Clean</span>
+                            </div>
+                            <p class="text-xs text-slate-500 mb-2">Hosur/Krishnagiri stretch.</p>
+                            <a href="https://www.google.com/maps/search/?api=1&query=Sri+Sampoorna+Bhavan+Hosur" target="_blank" class="map-btn">
+                                <i class="fas fa-map-pin"></i> View Location
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Photo Stop -->
+                    <div class="relative pl-10">
+                        <div class="absolute left-0 top-1 w-10 h-10 bg-white border-[3px] border-blue-400 rounded-full flex items-center justify-center z-10 text-blue-500 shadow-sm"><i class="fas fa-camera text-xs"></i></div>
+                        <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-100">
+                            <h4 class="font-bold text-slate-800">KRP Dam</h4>
+                            <p class="text-xs text-slate-500 mb-2">Short walk & photos (Krishnagiri).</p>
+                            <a href="https://www.google.com/maps/search/?api=1&query=KRP+Dam+Krishnagiri" target="_blank" class="map-btn">
+                                <i class="fas fa-camera"></i> View Location
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Lunch -->
+                    <div class="relative pl-10">
+                        <div class="absolute left-0 top-1 w-10 h-10 bg-white border-[3px] border-orange-400 rounded-full flex items-center justify-center z-10 font-bold text-[10px] text-orange-600 shadow-sm">12:30</div>
+                        <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-100">
+                            <h4 class="font-bold text-slate-800">Lunch: Salem</h4>
+                            <p class="text-xs text-slate-500 mb-2"><strong>Saravana Bhavan</strong> or similar good veg options.</p>
+                            <a href="https://www.google.com/maps/search/?api=1&query=Saravana+Bhavan+Salem" target="_blank" class="map-btn">
+                                <i class="fas fa-utensils"></i> Nav to Lunch
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Ascent -->
+                    <div class="relative pl-10">
+                        <div class="absolute left-0 top-1 w-10 h-10 bg-white border-[3px] border-purple-500 rounded-full flex items-center justify-center z-10 text-purple-700 shadow-sm"><i class="fas fa-mountain text-xs"></i></div>
+                        <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-100">
+                            <h4 class="font-bold text-slate-800">Ghat Ascent</h4>
+                            <p class="text-xs text-slate-500 mb-2">20 Hairpin Bends. Look for waterfall at 3rd bend.</p>
+                            <a href="https://www.google.com/maps/dir/?api=1&destination=Yercaud+Check+Post" target="_blank" class="map-btn">
+                                <i class="fas fa-mountain"></i> Start Climb
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+             <!-- RETURN Timeline -->
+            <div>
+                <h3 class="text-xs font-bold text-emerald-700 uppercase tracking-wider mb-5 pl-2 border-l-4 border-emerald-500">Return: Jan 1</h3>
+                <div class="relative timeline-line pl-2 space-y-8">
+                     <!-- Start Return -->
+                    <div class="relative pl-10">
+                        <div class="absolute left-0 top-1 w-10 h-10 bg-white border-[3px] border-slate-500 rounded-full flex items-center justify-center z-10 text-slate-500 shadow-sm"><i class="fas fa-car text-xs"></i></div>
+                        <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-100">
+                            <h4 class="font-bold text-slate-800">Depart Mudberys (14:30)</h4>
+                            <p class="text-xs text-slate-500 mb-2">Take <strong>Kuppanur Route</strong> to avoid traffic.</p>
+                            <a href="https://www.google.com/maps/dir/?api=1&origin=Mudberys+Yercaud&destination=Pruksa+Silvana+Bengaluru&waypoints=Harur+Tamil+Nadu|KPN+Fresh+Bellandur|Brigade+Parkside+East+Bengaluru" target="_blank" class="map-btn">
+                                <i class="fas fa-route"></i> Full Return Map
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Break -->
+                    <div class="relative pl-10">
+                        <div class="absolute left-0 top-1 w-10 h-10 bg-white border-[3px] border-orange-400 rounded-full flex items-center justify-center z-10 text-orange-500 shadow-sm"><i class="fas fa-coffee text-xs"></i></div>
+                        <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-100">
+                            <h4 class="font-bold text-slate-800">Coffee/Snack Stop</h4>
+                            <p class="text-xs text-slate-500 mb-2">Near Krishnagiri (A2B or similar) ~16:30.</p>
+                            <a href="https://www.google.com/maps/search/?api=1&query=Adyar+Ananda+Bhavan+Krishnagiri" target="_blank" class="map-btn">
+                                <i class="fas fa-coffee"></i> Find Coffee
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Drop KPN Fresh -->
+                    <div class="relative pl-10">
+                        <div class="absolute left-0 top-1 w-10 h-10 bg-white border-[3px] border-slate-500 rounded-full flex items-center justify-center z-10 text-slate-500 shadow-sm"><i class="fas fa-map-pin text-xs"></i></div>
+                        <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-100">
+                            <h4 class="font-bold text-slate-800">Drop: KPN Fresh Bellandur</h4>
+                            <p class="text-xs text-slate-500 mb-2">Approx 18:30. Cab Trip Ends.</p>
+                            <a href="https://www.google.com/maps/dir/?api=1&destination=KPN+Fresh+Bellandur" target="_blank" class="map-btn">
+                                <i class="fas fa-location-arrow"></i> Nav to Drop
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Drop Brigade -->
+                    <div class="relative pl-10">
+                        <div class="absolute left-0 top-1 w-10 h-10 bg-white border-[3px] border-slate-500 rounded-full flex items-center justify-center z-10 text-slate-500 shadow-sm"><i class="fas fa-map-pin text-xs"></i></div>
+                        <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-100">
+                            <h4 class="font-bold text-slate-800">Drop: Brigade Parkside East</h4>
+                            <p class="text-xs text-slate-500 mb-2">Approx 19:15.</p>
+                            <a href="https://www.google.com/maps/dir/?api=1&destination=Brigade+Parkside+East+Bengaluru" target="_blank" class="map-btn">
+                                <i class="fas fa-location-arrow"></i> Nav to Drop
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Final -->
+                    <div class="relative pl-10">
+                        <div class="absolute left-0 top-1 w-10 h-10 bg-white border-[3px] border-slate-700 rounded-full flex items-center justify-center z-10 text-slate-700 shadow-sm"><i class="fas fa-flag-checkered text-xs"></i></div>
+                        <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-100">
+                            <h4 class="font-bold text-slate-800">Finish: Pruksa Silvana</h4>
+                            <p class="text-xs text-slate-500 mb-2">Trip Concludes ~20:00.</p>
+                            <a href="https://www.google.com/maps/dir/?api=1&destination=Pruksa+Silvana+Bengaluru" target="_blank" class="map-btn">
+                                <i class="fas fa-home"></i> Nav Home
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ITINERARY TAB (Detailed) -->
+        <div id="tab-itinerary" class="tab-content">
+             <h2 class="text-2xl font-bold mb-4 serif text-slate-800">The Itinerary</h2>
+             
+             <!-- Day 1 -->
+             <div class="bg-white rounded-xl shadow-sm border border-slate-100 overflow-hidden mb-6">
+                 <div class="bg-emerald-50 p-3 border-b border-emerald-100 font-bold text-emerald-800 text-sm flex justify-between">
+                     <span>Dec 31: High-Altitude Arrival</span>
+                     <i class="fas fa-calendar-day"></i>
+                 </div>
+                 <div class="divide-y divide-slate-100">
+                     <div class="p-4 flex gap-4">
+                         <div class="text-xs font-bold text-slate-400 w-14 pt-1">06:00</div>
+                         <div>
+                             <h4 class="text-sm font-bold text-slate-800">Departure</h4>
+                             <p class="text-xs text-slate-500">Pruksa Silvana (XUV Start).</p>
+                         </div>
+                     </div>
+                     <div class="p-4 flex gap-4">
+                         <div class="text-xs font-bold text-slate-400 w-14 pt-1">07:00</div>
+                         <div>
+                             <h4 class="text-sm font-bold text-slate-800">Cab Pickup</h4>
+                             <p class="text-xs text-slate-500">KPN Fresh, Bellandur.</p>
+                         </div>
+                     </div>
+                     <div class="p-4 flex gap-4">
+                         <div class="text-xs font-bold text-slate-400 w-14 pt-1">08:30</div>
+                         <div>
+                             <h4 class="text-sm font-bold text-slate-800">Breakfast</h4>
+                             <p class="text-xs text-slate-500">A2B Krishnagiri or Sri Sampoorna Bhavan, Hosur.</p>
+                         </div>
+                     </div>
+                     <div class="p-4 flex gap-4">
+                         <div class="text-xs font-bold text-slate-400 w-14 pt-1">10:00</div>
+                         <div>
+                             <h4 class="text-sm font-bold text-slate-800">KRP Dam</h4>
+                             <p class="text-xs text-slate-500">Short walk and photography session.</p>
+                         </div>
+                     </div>
+                     <div class="p-4 flex gap-4">
+                         <div class="text-xs font-bold text-slate-400 w-14 pt-1">12:30</div>
+                         <div>
+                             <h4 class="text-sm font-bold text-slate-800">Lunch in Salem</h4>
+                             <p class="text-xs text-slate-500">Saravana Bhavan or similar.</p>
+                         </div>
+                     </div>
+                     <div class="p-4 flex gap-4">
+                         <div class="text-xs font-bold text-slate-400 w-14 pt-1">01:30</div>
+                         <div>
+                             <h4 class="text-sm font-bold text-slate-800">20 Hairpin Bends</h4>
+                             <p class="text-xs text-slate-500">Ghat Navigation. Stop at 3rd bend for "hidden" waterfall.</p>
+                         </div>
+                     </div>
+                     <div class="p-4 flex gap-4">
+                         <div class="text-xs font-bold text-slate-400 w-14 pt-1">03:00</div>
+                         <div>
+                             <h4 class="text-sm font-bold text-slate-800">Check-in</h4>
+                             <p class="text-xs text-slate-500">Mudberys Eco Stay.</p>
+                         </div>
+                     </div>
+                     <div class="p-4 flex gap-4">
+                         <div class="text-xs font-bold text-slate-400 w-14 pt-1">04:30</div>
+                         <div>
+                             <h4 class="text-sm font-bold text-slate-800">Peeku & Sky Park</h4>
+                             <p class="text-xs text-slate-500">Walking distance from stay.</p>
+                         </div>
+                     </div>
+                     <div class="p-4 flex gap-4">
+                         <div class="text-xs font-bold text-slate-400 w-14 pt-1">06:30</div>
+                         <div>
+                             <h4 class="text-sm font-bold text-slate-800">Yercaud Lake</h4>
+                             <p class="text-xs text-slate-500">Evening walk & boating.</p>
+                         </div>
+                     </div>
+                     <div class="p-4 flex gap-4">
+                         <div class="text-xs font-bold text-slate-400 w-14 pt-1">08:30</div>
+                         <div>
+                             <h4 class="text-sm font-bold text-slate-800">NYE Dinner</h4>
+                             <p class="text-xs text-slate-500">Altitude Kitchen (Views) or Private BBQ at Mudberys.</p>
+                         </div>
+                     </div>
+                 </div>
+             </div>
+
+             <!-- Day 2 -->
+             <div class="bg-white rounded-xl shadow-sm border border-slate-100 overflow-hidden mb-6">
+                 <div class="bg-blue-50 p-3 border-b border-blue-100 font-bold text-blue-800 text-sm flex justify-between">
+                     <span>Jan 1: Loop Road & Return</span>
+                     <i class="fas fa-sun"></i>
+                 </div>
+                 <div class="divide-y divide-slate-100">
+                     <div class="p-4 flex gap-4">
+                         <div class="text-xs font-bold text-slate-400 w-14 pt-1">06:15</div>
+                         <div>
+                             <h4 class="text-sm font-bold text-slate-800">Sunrise</h4>
+                             <p class="text-xs text-slate-500">Pagoda Point (Tribal Stone piles).</p>
+                         </div>
+                     </div>
+                     <div class="p-4 flex gap-4">
+                         <div class="text-xs font-bold text-slate-400 w-14 pt-1">09:00</div>
+                         <div>
+                             <h4 class="text-sm font-bold text-slate-800">Breakfast</h4>
+                             <p class="text-xs text-slate-500">Local cafe or at Stay.</p>
+                         </div>
+                     </div>
+                     <div class="p-4 flex gap-4">
+                         <div class="text-xs font-bold text-slate-400 w-14 pt-1">10:00</div>
+                         <div>
+                             <h4 class="text-sm font-bold text-slate-800">32km Loop Road</h4>
+                             <p class="text-xs text-slate-500">Coffee estates drive. Stop at Cauvery Peak.</p>
+                         </div>
+                     </div>
+                     <div class="p-4 flex gap-4">
+                         <div class="text-xs font-bold text-slate-400 w-14 pt-1">01:00</div>
+                         <div>
+                             <h4 class="text-sm font-bold text-slate-800">Lunch</h4>
+                             <p class="text-xs text-slate-500">Sweet Rascal or similar quirky spot.</p>
+                         </div>
+                     </div>
+                     <div class="p-4 flex gap-4">
+                         <div class="text-xs font-bold text-slate-400 w-14 pt-1">02:30</div>
+                         <div>
+                             <h4 class="text-sm font-bold text-slate-800">Depart via Kuppanur</h4>
+                             <p class="text-xs text-slate-500">Avoid Ghat traffic.</p>
+                         </div>
+                     </div>
+                 </div>
+             </div>
+        </div>
+
+        <!-- STAY TAB (Mudberys) -->
+        <div id="tab-stay" class="tab-content">
+            <div class="relative h-64 rounded-2xl overflow-hidden mb-6 shadow-md">
+                <img src="https://images.unsplash.com/photo-1587061949409-02df41d5e562?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover" alt="Mudberys Stay">
+                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/90 to-transparent p-5">
+                    <h2 class="text-2xl font-bold text-white serif">Mudberys Eco Stay</h2>
+                    <p class="text-white/80 text-sm"><i class="fas fa-leaf text-emerald-400 mr-1"></i> Sustainable Living</p>
+                </div>
+            </div>
+
+            <!-- Description -->
+            <div class="bg-white rounded-xl shadow-sm border border-slate-100 p-5 mb-6">
+                <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                    Nestled in Berry Garden along Pagoda Point Road, Mudberys is a unique sustainable property built using eco-friendly mud blocks and steel structures. This "earthen" experience regulates temperature naturally, perfect for the Yercaud climate.
+                </p>
+                <div class="grid grid-cols-2 gap-3 text-center">
+                    <div class="bg-slate-50 p-2 rounded">
+                        <i class="fas fa-wifi text-blue-500 mb-1"></i>
+                        <div class="text-xs font-bold">Free WiFi</div>
+                    </div>
+                    <div class="bg-slate-50 p-2 rounded">
+                        <i class="fas fa-parking text-slate-500 mb-1"></i>
+                        <div class="text-xs font-bold">Free Parking</div>
+                    </div>
+                    <div class="bg-slate-50 p-2 rounded">
+                        <i class="fas fa-fire text-orange-500 mb-1"></i>
+                        <div class="text-xs font-bold">Bonfire Area</div>
+                    </div>
+                    <div class="bg-slate-50 p-2 rounded">
+                        <i class="fas fa-mountain text-purple-500 mb-1"></i>
+                        <div class="text-xs font-bold">Rooftop View</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Host Profile Card -->
+            <div class="bg-white rounded-xl shadow-sm border border-slate-100 p-5 mb-6">
+                <div class="flex items-center gap-4 mb-4 border-b border-slate-100 pb-4">
+                    <div class="w-14 h-14 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center text-2xl font-bold">V</div>
+                    <div>
+                        <h3 class="font-bold text-slate-800 text-lg">Vignesh</h3>
+                        <p class="text-xs text-slate-500">Host since 2024 • Civil Engineer</p>
+                    </div>
+                </div>
+                <p class="text-sm text-slate-600 italic mb-4">"Hi, I'm just an ordinary guy with an extraordinary will! BnB host by passion for the love of hospitality."</p>
+                <a href="tel:9442069979" class="block bg-emerald-50 text-emerald-700 py-2.5 rounded-lg text-center font-bold text-sm border border-emerald-100 hover:bg-emerald-100">
+                    <i class="fas fa-phone-alt mr-2"></i>Call Host (9442069979)
+                </a>
+            </div>
+
+            <!-- Pricing (From Chat) -->
+            <div class="bg-indigo-50 rounded-xl p-5 mb-6 border border-indigo-100">
+                <h3 class="font-bold text-indigo-900 mb-3 flex items-center"><i class="fas fa-tag mr-2"></i> Add-on Pricing</h3>
+                <div class="space-y-2 text-sm">
+                    <div class="flex justify-between bg-white p-2 rounded"><span>🔥 Bonfire (Group)</span> <strong>₹800</strong></div>
+                    <div class="flex justify-between bg-white p-2 rounded"><span>🍗 BBQ Chicken (1.5kg)</span> <strong>₹1250</strong></div>
+                    <div class="flex justify-between bg-white p-2 rounded"><span>🧀 BBQ Paneer (1kg)</span> <strong>₹1000</strong></div>
+                    <div class="flex justify-between bg-white p-2 rounded"><span>🛌 Extra Mattress</span> <strong>₹750/p</strong></div>
+                </div>
+                <p class="text-[10px] text-indigo-600 mt-2">*Pre-order food 4 hours in advance.</p>
+            </div>
+
+            <!-- External Links -->
+            <div class="bg-white rounded-xl shadow-sm border border-slate-100 p-5 mb-6">
+                <h3 class="font-bold text-slate-800 mb-3 text-sm uppercase tracking-wider">Check Listings</h3>
+                <div class="grid grid-cols-1 gap-2">
+                    <a href="https://mudberys.com/" target="_blank" class="flex items-center justify-between p-3 rounded-lg bg-slate-50 border border-slate-100 hover:bg-slate-100 transition-colors">
+                        <span class="text-sm font-semibold text-slate-700"><i class="fas fa-globe mr-2 text-emerald-600"></i>Official Website</span>
+                        <i class="fas fa-external-link-alt text-slate-400 text-xs"></i>
+                    </a>
+                    <a href="https://www.airbnb.co.in/rooms/1207111813757373512" target="_blank" class="flex items-center justify-between p-3 rounded-lg bg-slate-50 border border-slate-100 hover:bg-slate-100 transition-colors">
+                        <span class="text-sm font-semibold text-slate-700"><i class="fab fa-airbnb mr-2 text-red-500"></i>Airbnb</span>
+                        <i class="fas fa-external-link-alt text-slate-400 text-xs"></i>
+                    </a>
+                    <a href="https://www.makemytrip.com/hotels/mudberys_yercaud-details-yercaud.html" target="_blank" class="flex items-center justify-between p-3 rounded-lg bg-slate-50 border border-slate-100 hover:bg-slate-100 transition-colors">
+                        <span class="text-sm font-semibold text-slate-700"><i class="fas fa-suitcase mr-2 text-blue-600"></i>MakeMyTrip</span>
+                        <i class="fas fa-external-link-alt text-slate-400 text-xs"></i>
+                    </a>
+                </div>
+            </div>
+
+            <a href="https://www.google.com/maps/dir/?api=1&destination=Mudberys+Yercaud" target="_blank" class="block w-full bg-blue-600 text-white text-center py-4 rounded-xl font-bold shadow-lg hover:bg-blue-700 transition active:scale-95">
+                <i class="fas fa-location-arrow mr-2"></i> Navigate to Stay
+            </a>
+        </div>
+
+        <!-- HISTORY & TALES TAB (Expanded) -->
+        <div id="tab-history" class="tab-content">
+            <h2 class="text-2xl font-bold mb-4 serif text-slate-800">Tales of Shevaroy</h2>
+
+            <!-- Section: Viewpoints -->
+            <div class="mb-6">
+                <h3 class="font-bold text-slate-800 mb-3 px-1 text-sm uppercase tracking-wider border-l-4 border-blue-500 pl-2">Seats of the Hills</h3>
+                
+                <div class="space-y-4">
+                    <!-- Lady's Seat -->
+                    <div class="bg-white rounded-xl p-4 shadow-sm border border-slate-100">
+                        <h4 class="font-bold text-slate-800 mb-1">Lady’s Seat</h4>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-3">
+                            Named after an English lady who reportedly spent her evenings here, this viewpoint offers a panoramic look at Salem city. At night, the city lights below resemble "glittering gold stars".
+                        </p>
+                         <div class="flex gap-2">
+                            <a href="https://en.wikipedia.org/wiki/Yercaud#Lady's_Seat" target="_blank" class="wiki-btn"><i class="fab fa-wikipedia-w"></i> Wiki</a>
+                            <a href="https://www.google.com/maps/search/?api=1&query=Ladys+Seat+Yercaud" target="_blank" class="wiki-btn"><i class="fas fa-map"></i> Maps</a>
+                            <a href="https://www.google.com/maps/dir/?api=1&destination=Ladys+Seat+Yercaud" target="_blank" class="map-btn"><i class="fas fa-location-arrow"></i> Nav</a>
+                        </div>
+                    </div>
+
+                    <!-- Pagoda Point -->
+                    <div class="bg-white rounded-xl p-4 shadow-sm border border-slate-100">
+                        <h4 class="font-bold text-slate-800 mb-1">Pagoda Point</h4>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-3">
+                            Located on the eastern part of the hills, this site features four heaps of flat stones arranged in a pyramid fashion by the local Malayali tribes. Best for Sunrise.
+                        </p>
+                        <div class="flex gap-2">
+                            <a href="https://en.wikipedia.org/wiki/Yercaud#Pagoda_Point" target="_blank" class="wiki-btn"><i class="fab fa-wikipedia-w"></i> Wiki</a>
+                            <a href="https://www.google.com/maps/search/?api=1&query=Pagoda+Point+Yercaud" target="_blank" class="wiki-btn"><i class="fas fa-map"></i> Maps</a>
+                            <a href="https://www.google.com/maps/dir/?api=1&destination=Pagoda+Point+Yercaud" target="_blank" class="map-btn"><i class="fas fa-location-arrow"></i> Nav</a>
+                        </div>
+                    </div>
+
+                    <!-- Tipperary -->
+                    <div class="bg-white rounded-xl p-4 shadow-sm border border-slate-100">
+                        <h4 class="font-bold text-slate-800 mb-1">Tipperary Viewpoint</h4>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-3">
+                            Situated at the southernmost end, it offers surreal views of the elephant tooth rocks, which are white meteorite-like formations visible on the hillside.
+                        </p>
+                        <div class="flex gap-2">
+                             <a href="https://www.google.com/maps/search/?api=1&query=Tipperary+Viewpoint+Yercaud" target="_blank" class="wiki-btn"><i class="fas fa-map"></i> Maps</a>
+                            <a href="https://www.google.com/maps/dir/?api=1&destination=Tipperary+Viewpoint+Yercaud" target="_blank" class="map-btn"><i class="fas fa-location-arrow"></i> Nav</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section: Nature -->
+            <div class="mb-6">
+                <h3 class="font-bold text-slate-800 mb-3 px-1 text-sm uppercase tracking-wider border-l-4 border-emerald-500 pl-2">Natural Wonders</h3>
+                
+                <div class="space-y-4">
+                    <!-- Emerald Lake -->
+                    <div class="bg-white rounded-xl p-4 shadow-sm border border-slate-100">
+                        <h4 class="font-bold text-slate-800 mb-1">Emerald Lake</h4>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-3">
+                            The centerpiece of Yercaud and the only natural lake in South Indian hill stations. Offers pedal and row-boating facilities.
+                        </p>
+                        <div class="flex gap-2">
+                            <a href="https://en.wikipedia.org/wiki/Yercaud_Lake" target="_blank" class="wiki-btn"><i class="fab fa-wikipedia-w"></i> Wiki</a>
+                            <a href="https://www.google.com/maps/search/?api=1&query=Yercaud+Lake" target="_blank" class="wiki-btn"><i class="fas fa-map"></i> Maps</a>
+                            <a href="https://www.google.com/maps/dir/?api=1&destination=Yercaud+Lake" target="_blank" class="map-btn"><i class="fas fa-location-arrow"></i> Nav</a>
+                        </div>
+                    </div>
+
+                    <!-- Kiliyur Falls -->
+                    <div class="bg-white rounded-xl p-4 shadow-sm border border-slate-100">
+                        <h4 class="font-bold text-slate-800 mb-1">Kiliyur Falls</h4>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-3">
+                            Formed by the overflow of Yercaud Lake, these falls drop from a height of 300 feet. The descent involves ~500 steps.
+                        </p>
+                         <div class="flex gap-2">
+                            <a href="https://en.wikipedia.org/wiki/Kiliyur_Falls" target="_blank" class="wiki-btn"><i class="fab fa-wikipedia-w"></i> Wiki</a>
+                            <a href="https://www.google.com/maps/search/?api=1&query=Kiliyur+Falls+Yercaud" target="_blank" class="wiki-btn"><i class="fas fa-map"></i> Maps</a>
+                            <a href="https://www.google.com/maps/dir/?api=1&destination=Kiliyur+Falls+Yercaud" target="_blank" class="map-btn"><i class="fas fa-location-arrow"></i> Nav</a>
+                        </div>
+                    </div>
+
+                    <!-- Orchidarium -->
+                    <div class="bg-white rounded-xl p-4 shadow-sm border border-slate-100">
+                        <h4 class="font-bold text-slate-800 mb-1">National Orchidarium</h4>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-3">
+                            Maintained by the Botanical Survey of India. It houses 188 species of orchids, including the rare "Kurinji" flowers.
+                        </p>
+                         <div class="flex gap-2">
+                            <a href="https://en.wikipedia.org/wiki/National_Orchidarium" target="_blank" class="wiki-btn"><i class="fab fa-wikipedia-w"></i> Wiki</a>
+                            <a href="https://www.google.com/maps/search/?api=1&query=National+Orchidarium+Yercaud" target="_blank" class="wiki-btn"><i class="fas fa-map"></i> Maps</a>
+                            <a href="https://www.google.com/maps/dir/?api=1&destination=National+Orchidarium+Yercaud" target="_blank" class="map-btn"><i class="fas fa-location-arrow"></i> Nav</a>
+                        </div>
+                    </div>
+
+                    <!-- Bear's Cave -->
+                    <div class="bg-white rounded-xl p-4 shadow-sm border border-slate-100">
+                        <h4 class="font-bold text-slate-800 mb-1">Bear’s Cave</h4>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-3">
+                            Located within a private coffee estate near Norton Bungalow, this natural cavern is believed to have been a hideout for Tipu Sultan.
+                        </p>
+                        <div class="flex gap-2">
+                            <a href="https://www.google.com/maps/search/?api=1&query=Bears+Cave+Yercaud" target="_blank" class="wiki-btn"><i class="fas fa-map"></i> Maps</a>
+                            <a href="https://www.google.com/maps/dir/?api=1&destination=Bears+Cave+Yercaud" target="_blank" class="map-btn"><i class="fas fa-location-arrow"></i> Nav</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Floating AI Button -->
+    <button onclick="toggleAiModal()" class="fab-ai bg-emerald-600 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-lg hover:bg-emerald-700 transition-colors">
+        <i class="fas fa-sparkles text-xl"></i>
+    </button>
+
+    <!-- AI Modal -->
+    <div id="aiModal" class="fixed inset-0 bg-slate-900/90 hidden z-[70] backdrop-blur-sm flex flex-col transition-all duration-300">
+        <div class="flex-1 flex flex-col bg-slate-50 m-4 rounded-2xl overflow-hidden shadow-2xl relative">
+            <!-- Modal Header -->
+            <div class="bg-white p-4 border-b border-slate-100 flex justify-between items-center shadow-sm z-10">
+                <div>
+                    <h3 class="font-bold text-slate-800 flex items-center"><i class="fas fa-robot text-emerald-600 mr-2"></i>AI Guide</h3>
+                    <p class="text-[10px] text-slate-500">Knows your convoy & stay details</p>
+                </div>
+                <button onclick="toggleAiModal()" class="w-8 h-8 rounded-full bg-slate-100 text-slate-500 flex items-center justify-center hover:bg-slate-200">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <!-- Chat Area -->
+            <div id="chatContainer" class="flex-1 overflow-y-auto p-4 space-y-4 bg-slate-50 no-scrollbar">
+                <div class="chat-ai bg-white p-4 rounded-xl shadow-sm border border-slate-100 text-sm">
+                    <p>👋 <strong>Vanakkam!</strong> I'm your Yercaud travel companion.</p>
+                    <p class="mt-2">I know you're driving the <strong>XUV & Deepam Cab</strong> and staying at <strong>Mudberys</strong>. Ask me anything about the route, the history, or help with translations!</p>
+                </div>
+            </div>
+
+            <!-- Quick Prompts -->
+            <div class="px-4 py-2 bg-white border-t border-slate-100 overflow-x-auto whitespace-nowrap no-scrollbar space-x-2">
+                <button onclick="sendPrompt('Tell me a spooky ghost story about Yercaud')" class="inline-block px-3 py-1.5 bg-indigo-50 text-indigo-700 text-xs rounded-full border border-indigo-100 font-medium">👻 Ghost Story</button>
+                <button onclick="sendPrompt('Translate: Where is the nearest petrol bunk? to Tamil')" class="inline-block px-3 py-1.5 bg-orange-50 text-orange-700 text-xs rounded-full border border-orange-100 font-medium">🗣️ Translate</button>
+                <button onclick="sendPrompt('Give me driving tips for the 20 hairpin bends')" class="inline-block px-3 py-1.5 bg-emerald-50 text-emerald-700 text-xs rounded-full border border-emerald-100 font-medium">🚗 Driving Tips</button>
+                <button onclick="sendPrompt('What is the history of the Grange?')" class="inline-block px-3 py-1.5 bg-blue-50 text-blue-700 text-xs rounded-full border border-blue-100 font-medium">🏰 History</button>
+            </div>
+
+            <!-- Input Area -->
+            <div class="p-4 bg-white border-t border-slate-200">
+                <div class="flex gap-2">
+                    <input type="text" id="userQuery" placeholder="Ask about Yercaud..." class="flex-1 bg-slate-100 border-0 rounded-xl px-4 py-3 text-sm focus:ring-2 focus:ring-emerald-500 outline-none">
+                    <button onclick="handleSend()" class="bg-emerald-600 text-white w-12 rounded-xl flex items-center justify-center hover:bg-emerald-700 transition-colors">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bottom Nav -->
+    <nav class="fixed bottom-0 w-full bg-white border-t border-slate-200 flex justify-around py-3 px-2 z-50 text-[10px] font-medium text-slate-400 pb-safe shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.05)]">
+        <button onclick="switchTab('tab-home')" class="nav-btn active flex flex-col items-center w-full space-y-1 text-emerald-600 transition-colors">
+            <i class="fas fa-compass text-lg"></i>
+            <span>Guide</span>
+        </button>
+        <button onclick="switchTab('tab-route')" class="nav-btn flex flex-col items-center w-full space-y-1 hover:text-emerald-600 transition-colors">
+            <i class="fas fa-route text-lg"></i>
+            <span>Route</span>
+        </button>
+        <button onclick="switchTab('tab-stay')" class="nav-btn flex flex-col items-center w-full space-y-1 hover:text-emerald-600 transition-colors">
+            <i class="fas fa-bed text-lg"></i>
+            <span>Stay</span>
+        </button>
+        <button onclick="switchTab('tab-history')" class="nav-btn flex flex-col items-center w-full space-y-1 hover:text-emerald-600 transition-colors">
+            <i class="fas fa-book-open text-lg"></i>
+            <span>Tales</span>
+        </button>
+        <button onclick="switchTab('tab-itinerary')" class="nav-btn flex flex-col items-center w-full space-y-1 hover:text-emerald-600 transition-colors">
+            <i class="fas fa-calendar-alt text-lg"></i>
+            <span>Plan</span>
+        </button>
+    </nav>
+
+    <!-- Traffic Modal -->
+    <div id="trafficModal" class="fixed inset-0 bg-slate-900/80 hidden z-[60] flex items-center justify-center p-4 backdrop-blur-sm transition-opacity">
+        <div class="bg-white rounded-2xl max-w-xs w-full p-6 shadow-2xl transform transition-all scale-100">
+            <div class="text-center mb-4">
+                <div class="w-12 h-12 bg-red-50 rounded-full flex items-center justify-center mx-auto mb-3">
+                    <i class="fas fa-traffic-light text-red-500 text-xl"></i>
+                </div>
+                <h3 class="text-lg font-bold text-slate-900">Dec 31 Traffic</h3>
+            </div>
+            <div class="text-xs text-slate-600 space-y-3 bg-slate-50 p-3 rounded-lg border border-slate-100">
+                <p><strong>One-Way Rule:</strong></p>
+                <ul class="list-disc ml-4 space-y-1">
+                    <li><span class="text-green-600 font-bold">UP:</span> Salem Main Ghat (Hairpin Bends).</li>
+                    <li><span class="text-red-600 font-bold">DOWN:</span> Kuppanur-Harur route only.</li>
+                </ul>
+            </div>
+            <button onclick="closeTrafficAlert()" class="mt-5 w-full bg-slate-900 text-white py-3 rounded-xl font-bold text-sm hover:bg-slate-800">Acknowledged</button>
+        </div>
+    </div>
+
+    <script>
+        // --- Navigation Logic ---
+        function switchTab(tabId) {
+            document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('active'));
+            document.getElementById(tabId).classList.add('active');
+            
+            document.querySelectorAll('.nav-btn').forEach(btn => {
+                btn.classList.remove('text-emerald-600'); 
+                btn.classList.add('text-slate-400');
+            });
+            event.currentTarget.classList.remove('text-slate-400');
+            event.currentTarget.classList.add('text-emerald-600');
+            
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function showTrafficAlert() { document.getElementById('trafficModal').classList.remove('hidden'); }
+        function closeTrafficAlert() { document.getElementById('trafficModal').classList.add('hidden'); }
+
+        // --- AI Chat Logic ---
+        const apiKey = ""; // Runtime provided key
+        const aiModal = document.getElementById('aiModal');
+        const chatContainer = document.getElementById('chatContainer');
+        const userQueryInput = document.getElementById('userQuery');
+
+        function toggleAiModal() {
+            if (aiModal.classList.contains('hidden')) {
+                aiModal.classList.remove('hidden');
+                setTimeout(() => userQueryInput.focus(), 100);
+            } else {
+                aiModal.classList.add('hidden');
+            }
+        }
+
+        function appendMessage(text, isUser) {
+            const div = document.createElement('div');
+            div.className = `chat-message ${isUser ? 'chat-user' : 'chat-ai'}`;
+            
+            if (isUser) {
+                div.textContent = text;
+            } else {
+                div.innerHTML = marked.parse(text); 
+            }
+            
+            chatContainer.appendChild(div);
+            chatContainer.scrollTo({ top: chatContainer.scrollHeight, behavior: 'smooth' });
+        }
+
+        function showTyping() {
+            const div = document.createElement('div');
+            div.className = 'chat-message chat-ai typing-indicator';
+            div.id = 'typingIndicator';
+            div.innerHTML = '<span class="typing-dot"></span><span class="typing-dot"></span><span class="typing-dot"></span>';
+            chatContainer.appendChild(div);
+            chatContainer.scrollTo({ top: chatContainer.scrollHeight, behavior: 'smooth' });
+        }
+
+        function removeTyping() {
+            const el = document.getElementById('typingIndicator');
+            if (el) el.remove();
+        }
+
+        async function fetchGeminiResponse(userText) {
+            const apiEndpoint = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-09-2025:generateContent?key=${apiKey}`;
+            
+            // System prompt with context about the trip
+            const systemPrompt = `You are an enthusiastic and helpful local travel guide for a group traveling to Yercaud, Tamil Nadu. 
+            CONTEXT:
+            - Date: Dec 31st (New Year's Eve).
+            - Vehicles: A convoy of one XUV (Lead car) and one Deepam Cab (Sedan AC, ID #598487), plus a bike in the middle.
+            - Accommodation: Mudberys Eco Stay, Berry Garden. Host is Vignesh.
+            - Key Locations: 20 Hairpin bends, Pagoda Point, Emerald Lake, Kuppanur return route.
+            - Stops: Brigade Parkside East, KPN Fresh Bellandur, Pruksa Silvana.
+            
+            STYLE:
+            - Keep answers concise and mobile-friendly (short paragraphs).
+            - Use relevant emojis.
+            - If asked about translations, provide the Tamil phrase and phonetic pronunciation.
+            - Be fun and adventurous!`;
+
+            try {
+                const response = await fetch(apiEndpoint, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        contents: [{ parts: [{ text: userText }] }],
+                        systemInstruction: { parts: [{ text: systemPrompt }] }
+                    })
+                });
+
+                if (!response.ok) throw new Error('API Error');
+
+                const data = await response.json();
+                return data.candidates?.[0]?.content?.parts?.[0]?.text || "I'm having trouble connecting to the hills right now. Try again?";
+            } catch (error) {
+                console.error(error);
+                return "⚠️ Signal weak in the Ghats! (API Error, please check console/key).";
+            }
+        }
+
+        async function handleSend() {
+            const text = userQueryInput.value.trim();
+            if (!text) return;
+
+            // 1. Show User Message
+            appendMessage(text, true);
+            userQueryInput.value = '';
+
+            // 2. Show Typing
+            showTyping();
+
+            // 3. Fetch AI
+            const aiResponse = await fetchGeminiResponse(text);
+
+            // 4. Show AI Message
+            removeTyping();
+            appendMessage(aiResponse, false);
+        }
+
+        function sendPrompt(text) {
+            userQueryInput.value = text;
+            handleSend();
+        }
+
+        // Handle Enter key
+        userQueryInput.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') handleSend();
+        });
+
+        // iPhone safe area adjustment
+        if (CSS.supports('padding-bottom: env(safe-area-inset-bottom)')) {
+            document.querySelector('.pb-safe').style.paddingBottom = 'calc(env(safe-area-inset-bottom) + 10px)';
+        }
+    </script>
+</body>
+</html>
